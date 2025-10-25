@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Title -->
+    <title>Login</title>
+    <!-- bootstarp -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- css -->
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <!-- start main section -->
+    <main>
+      <section
+        class="form w-50 mx-auto text-center main-bg mt-5 shadow-lg py-5"
+      >
+        <div class="form-header">
+          <h1 class="main-color">Smart Login System</h1>
+        </div>
+        <div class="form-inputs mt-3">
+          <input
+            id="inEmailInput"
+            type="text"
+            class="w-75 mx-auto"
+            placeholder="Enter Your Email"
+          />
+          <input
+            id="inPasswordInput"
+            type="password"
+            class="w-75 mx-auto mt-3"
+            placeholder="Enter Your password"
+          />
+          <p class="required text-danger mt-2 d-none">All inputs is required</p>
+          <p class="incorrect text-danger mt-2 d-none">
+            incorrect email or password
+          </p>
+        </div>
+        <div class="form-btn mt-4">
+          <button id="signIn" class="btn btn-outline-info w-75">Login</button>
+        </div>
+        <div class="form-footer text-white mt-3">
+          <p>Don’t have an account? <a id="upPage" href="#"> Sign Up</a></p>
+        </div>
+      </section>
+    </main>
+    <!-- end main section -->
+
+    <!-- js bootstrap -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- main js -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

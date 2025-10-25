@@ -1,0 +1,56 @@
+/* global Style */
+:root {
+  --main-color: #17a2b8;
+  --main-background-color: #24353f;
+}
+
+body {
+  background-color: var(--main-background-color);
+  font-family: sans-serif;
+}
+
+.main-color {
+  color: var(--main-color);
+}
+.main-bg {
+  background-color: var(--main-background-color);
+}
+input {
+  background-color: var(--main-background-color);
+  border: 1px solid white;
+  padding-block: 5px;
+  border-radius: 5px;
+  padding-left: 15px;
+  color: #ffffff;
+}
+input:focus {
+  border-color: #17a2b8;
+  transition: all 0.4s;
+  outline: 0;
+}
+::placeholder {
+  color: #b6b6b6;
+  /* padding-left: 10px; */
+}
+a {
+  text-decoration: none;
+  color: #ffffff;
+}
+a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+button:focus {
+  box-shadow: none !important;
+}
+.form {
+  box-shadow: -5px 3px 15px 3px rgba(0, 0, 0, 0.5) !important;
+}
+/* navbar style */
+nav a {
+  font-size: 20px;
+  text-decoration: none !important;
+}
+nav button:hover {
+  color: #ffffff !important;
+}
